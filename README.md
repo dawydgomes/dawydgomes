@@ -35,11 +35,11 @@
   </tr>
 </table>
 
-## 🚀 Projeto em destaque
+## 🚀 Projetos em destaque
 
 <table>
   <tr>
-    <td>
+    <td colspan="2">
       <h3>🌿 <a href="https://github.com/dawydgomes/manguezal-recife">Manguezal Recife</a></h3>
       Site educativo sobre os manguezais do Recife: mapa interativo das áreas de mangue,
       minigames (corrida do caranguejo, jogo da memória e quiz), curiosidades e notícias via API do IBGE.
@@ -48,6 +48,21 @@
       <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178c6?style=flat-square&logo=typescript&logoColor=white">
       <img alt="Vite" src="https://img.shields.io/badge/Vite-646cff?style=flat-square&logo=vite&logoColor=white">
       <img alt="Leaflet" src="https://img.shields.io/badge/Leaflet-199900?style=flat-square&logo=leaflet&logoColor=white">
+    </td>
+  </tr>
+  <tr>
+    <td width="55%" valign="top">
+      <h3>📺 <a href="https://github.com/dawydgomes/LivreTV">LivreTV</a></h3>
+      Player de IPTV gratuito para Roku com visual de central de mídia: login Xtream
+      (usuário e senha ou código), listas M3U, canais abertos prontos e configuração
+      pelo celular via QR Code.
+      <br><br>
+      <img alt="Roku" src="https://img.shields.io/badge/Roku-6f1ab1?style=flat-square&logo=roku&logoColor=white">
+      <img alt="BrightScript" src="https://img.shields.io/badge/BrightScript-17a2d8?style=flat-square">
+      <img alt="SceneGraph" src="https://img.shields.io/badge/SceneGraph-1246b8?style=flat-square">
+    </td>
+    <td width="45%" valign="top">
+      <a href="https://github.com/dawydgomes/LivreTV"><img alt="Tela Início do LivreTV na TV" src="https://raw.githubusercontent.com/dawydgomes/LivreTV/main/docs/prints/inicio.jpg" width="100%"></a>
     </td>
   </tr>
 </table>
